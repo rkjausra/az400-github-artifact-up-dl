@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Az400.Demo.Artifact/Az400.Demo.Artifact.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Az400.Demo.Artifact.Tests/Az400.Demo.Artifact.Tests.csproj" />
+  </Folder>
+</Solution>
